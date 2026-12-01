@@ -84,21 +84,6 @@ export const nodes: PortfolioNode[] = [
     },
   },
   {
-    id: 'triton-neurotech',
-    title: 'Triton NeuroTech',
-    shortDescription: 'Software Engineer — brain-computer interfaces',
-    type: 'experience',
-    tags: ['Neurotechnology', 'Neural Networks', 'Embedded Systems'],
-    href: '/project/triton-neurotech',
-    detail: {
-      description: 'Real-time neural signal classification driving a robotic prosthetic arm.',
-      longDescription: 'Student software engineer on the prosthetics team: built the signal processing and neural network layer that turns raw EMG readings into real-time control commands for a robotic arm, deployed on Arduino. Also coordinated outreach events introducing brain-computer interfaces to students and the public.',
-      date: 'Sep 2022 – June 2023',
-      skills: ['Python', 'Neural Networks', 'EMG', 'Arduino'],
-      links: [{ label: 'neurotech.ucsd.edu', url: 'https://neurotech.ucsd.edu' }],
-    },
-  },
-  {
     id: 'weill-cornell',
     title: 'Weill Cornell / Memorial Sloan Kettering Lewis Lab',
     shortDescription: 'Quantitative assays for targeted cancer therapeutics',
